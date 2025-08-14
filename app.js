@@ -93,3 +93,18 @@ document.querySelector(".login-form").addEventListener("submit", function (e) {
         alert("Yuborishda xatolik yuz berdi!");
     });
 });
+
+let password = document.getElementById("password");
+let toggleIcon = document.getElementById("toggleIcon");
+
+toggleIcon.addEventListener("click", () => {
+    if (password.type === "password") {
+        password.type = "text"; // ko‘rsatish
+        toggleIcon.classList.remove("fa-eye-slash");
+        toggleIcon.classList.add("fa-eye"); // ochiq ko‘z icon
+    } else {
+        password.type = "password"; // yashirish
+        toggleIcon.classList.remove("fa-eye");
+        toggleIcon.classList.add("fa-eye-slash"); // yopiq ko‘z icon
+    }
+});
